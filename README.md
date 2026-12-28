@@ -1,4 +1,4 @@
-![](https://komarev.com/ghpvc/?username=c1k-pt&color=white&label=uniforms)
+![](https://komarev.com/ghpvc/?username=c1k-pt&color=black&label=uniforms)
 
 [send us a message here](https://c1k.atabook.org/) <- responses may vary from who depends on what you send lolol
 
