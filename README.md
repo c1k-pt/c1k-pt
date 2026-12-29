@@ -5,10 +5,6 @@
       be careful of who you trust. it might even be someone in your management team, theyre a huge help to us for getting us the uniforms of regis we're banned in lol ♡ 
     </details>
 
-<img width="735" height="664" alt="1000215179" src="https://github.com/user-attachments/assets/732390f8-55b2-4537-885c-538da265c52e" />
-</div>
-
-
 ![](https://komarev.com/ghpvc/?username=c1k-pt&color=gray&label=those⠀who⠀are⠀curious)
 
 im so flattered at how people like me the most out of the three ⁠♡♡ sending love to everyone -13
