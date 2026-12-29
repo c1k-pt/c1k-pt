@@ -28,6 +28,10 @@ mss
 csmp
 smb
 bug
+    anb
+    sango 
+    trs
+    sms
       cecilia's uniforms
     thirteen's uniforms
     kitty's uniforms
