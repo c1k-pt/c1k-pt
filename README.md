@@ -1,5 +1,5 @@
 <div align="center">
-    # WE ARE NOT PART OF 212 OR TOPT
+# WE ARE NOT PART OF 212 OR TOPT
 we're c1k! yay! welcome us
     <details>
         <summary>you might wanna see this</summary>
