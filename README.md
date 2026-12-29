@@ -2,7 +2,7 @@
     <details>
         <summary>you might wanna see this</summary>
         <img width="1079" height="738" alt="1000215400" src="https://github.com/user-attachments/assets/eb7de1c5-38f1-4526-b482-d8abd653f9d5" />
-      $\color{#FF0000}{\text{be careful of who you trust}}$. it might even be someone in your management team, theyre a huge help to us for getting us the uniforms of regis we're banned in lol ♡ (aswell as in server screenshots, this shit too easy lolol you know who you are!) 
+      $\color{#FF0000}{\text{be careful of who you trust}}$. it might even be someone in your management team, theyre a huge help to us for getting us the uniforms of regis we're banned in lol ♡ (aswell as in-server screenshots, this shit too easy lolol you know who you are!) 
     </details>
 
 ![](https://komarev.com/ghpvc/?username=c1k-pt&color=gray&label=those⠀who⠀are⠀curious)
