@@ -19,6 +19,7 @@ we love it when you stare at us ingame omg it just tells us that you acknowledge
 
 <details>
         <summary>regis we've gotten</summary>
+we noticed a few things missing in the [document](https://docs.google.com/document/d/19-CIKvHjWCqNQDdQE7EAOJJkjrivT3NhWV9if4ivuBw/mobilebasic) so we'd like to help out.
     raf
 pon
 paw
