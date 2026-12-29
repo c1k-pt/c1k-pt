@@ -19,7 +19,7 @@ we love it when you stare at us ingame omg it just tells us that you acknowledge
 
 <details>
         <summary>regis we've gotten</summary>
-we noticed a few things missing in the document so we'd like to help out. we've gotten raf pon paw sbsc sps rf mss csmp smb bug anb sango trs sms mad sdr cdx so far. updating this daily
-    <img width="504" height="1258" alt="1000215431" src="https://github.com/user-attachments/assets/a1b2c9cd-cd12-4d4f-b6fa-1389856b4756" />
+we noticed a few things missing in the document so we'd like to help out. we've gotten raf pon paw sbsc sps rf mss csmp smb bug anb sango trs sms mad sdr cdx so far. updating this daily⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀
+    <img width="504" height="1258" alt="1000215431" src="https://github.com/user-attachments/assets/a1b2c9cd-cd12-4d4f-b6fa-1389856b4756" />⠀
     you put csmp twice ^^^^^ there are also a lot of grammatical errors, maybe we should just make our own blacklist document dont you think so?
 
