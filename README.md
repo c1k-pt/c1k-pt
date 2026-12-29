@@ -1,7 +1,6 @@
-# WE ARE NOT PART OF 212 OR TOPT
-we're c1k! yay! welcome us
-
 <div align="center">
+    # WE ARE NOT PART OF 212 OR TOPT
+we're c1k! yay! welcome us
     <details>
         <summary>you might wanna see this</summary>
         <img width="1079" height="738" alt="1000215400" src="https://github.com/user-attachments/assets/eb7de1c5-38f1-4526-b482-d8abd653f9d5" />
