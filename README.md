@@ -19,6 +19,15 @@ we love it when you stare at us ingame omg it just tells us that you acknowledge
 
 <details>
         <summary>regis we've gotten</summary>
+    raf
+pon
+paw
+sbsc
+sps
+mss
+csmp
+smb
+bug
       cecilia's uniforms
     thirteen's uniforms
     kitty's uniforms
