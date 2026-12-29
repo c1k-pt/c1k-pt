@@ -1,5 +1,3 @@
-# WE ARE NOT PART OF 212 OR TOPT
-we're c1k! yay! welcome us
 <div align="center">
     <details>
         <summary>you might wanna see this</summary>
@@ -13,7 +11,10 @@ im so flattered at how people like me the most out of the three ⁠♡♡ sendin
 
 [send us a message here](https://c1k.atabook.org/) <- responses may vary from who depends on what you send lolol
 
-we wanna stay on the line of only stealing uniforms and mocking things only a ponytown player would understand. anything else that may push us beyond that line you can regard us about it and we'll change. we wont give direct answers if its a question like "whats your motive" we're not that stupid lol dont waste your time. 
+    <details>
+        <summary>read me before sending a message on our ata</summary>
+        we wanna stay on the line of only stealing uniforms and mocking things only a ponytown player would understand. anything else that may push us beyond that line you can regard us about it and we'll change. we wont give direct answers if its a question like "whats your motive" we're not that stupid lol dont waste your time. 
+    </details>
 
 we love it when you stare at us ingame omg it just tells us that you acknowledge us and want to involve yourself
 
@@ -22,3 +23,4 @@ we love it when you stare at us ingame omg it just tells us that you acknowledge
 <details>
         <summary>regis we've gotten</summary>
 we noticed a few things missing in the document so we'd like to help out. we've gotten raf pon paw sbsc sps rf mss csmp smb bug anb sango trs sms mad sdr so far. updating this daily.
+    <details>
