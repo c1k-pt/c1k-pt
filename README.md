@@ -1,3 +1,6 @@
+# WE ARE NOT PART OF 212 OR TOPT
+we're c1k! yay! welcome us
+
 <div align="center">
     <details>
         <summary>you might wanna see this</summary>
