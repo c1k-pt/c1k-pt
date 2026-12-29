@@ -20,7 +20,3 @@ we love it when you stare at us ingame omg it just tells us that you acknowledge
 <details>
         <summary>regis we've gotten</summary>
 we noticed a few things missing in the document so we'd like to help out. we've gotten raf pon paw sbsc sps mss csmp smb bug anb sango trs sms so far. updating this daily.
-      cecilia's uniforms
-    thirteen's uniforms
-    kitty's uniforms
-    </details>
