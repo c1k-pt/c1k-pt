@@ -7,9 +7,7 @@
 
 ![](https://komarev.com/ghpvc/?username=c1k-pt&color=gray&label=those⠀who⠀are⠀curious)
 
-im so flattered at how people like me the most out of the three ⁠♡♡ sending love to everyone -13
-
-[send us a message here](https://c1k.atabook.org/) <- responses may vary from who depends on what you send lolol
+no more atabook, some creep deleted it somehow
 
 WE ARE NOT TOPT OR 212. we're c1k :3 we wanna stay on the line of only stealing uniforms and mocking things only a ponytown player would understand. anything else that may push us beyond that line you can regard us about it and we'll change. we wont give direct answers if its a question like "whats your motive" we're not that stupid lol dont waste your time. 
 
