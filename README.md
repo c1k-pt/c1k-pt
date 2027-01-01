@@ -13,8 +13,6 @@ WE ARE NOT TOPT OR 212. we're c1k :3 we wanna stay on the line of only stealing 
 
 we love it when you stare at us ingame omg it just tells us that you acknowledge us and want to involve yourself
 
-[8 ballsacks](https://GitHub.com/8-baii) is obsessed with me and likes to harass me whenever im on pony town (im sorry fanboy im busy ill unblock you in a week okay) -13
-
 <details>
         <summary>regis we've gotten</summary>
 we noticed a few things missing in the document so we'd like to help out. we've gotten raf 123rd pon paw sbsc sps rf mss csmp smb bug anb sango trs sms 13th ecc mad sdr cdx hw nkii wbu so far. updating this daily
