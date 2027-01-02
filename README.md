@@ -9,7 +9,7 @@
 
 no ata 4 us ig [pinterest](https://pin.it/7JHYec86V)
 
-yall paw +regi mfs crazy 😭 so devoted to ur digital group gosh get a life PLEASE we're not even doing anything controversial or immoral within general standards
+yall paw +regi mfs crazy 😭 so devoted to ur digital group gosh get a life PLEASE we're not even doing anything controversial or immoral within general standards lol js let us be
 
 WE ARE NOT TOPT OR 212. we're c1k :3 we wanna stay on the line of only stealing uniforms and mocking things only a ponytown player would understand. anything else that may push us beyond that line you can regard us about it and we'll change. we wont give direct answers if its a question like "whats your motive" we're not that stupid lol dont waste your time. 
 
